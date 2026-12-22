@@ -1,0 +1,13 @@
+{
+ "id": "vfx_cemetery_fog",
+ "source_index": 80,
+ "source_file": "visual effect/Midnight Cemetery Fog Sprite Sheet.png",
+ "file": "vfx/vfx_cemetery_fog.png",
+ "frameWidth": 352,
+ "frameHeight": 122,
+ "cols": 4,
+ "rows": 3,
+ "frames": 12,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "ui_title_frames",
+ "source_index": 73,
+ "source_file": "UI และหน้าเมนู/กรอบชื่อเรื่องกนกบรอนซ์โบราณ.png",
+ "file": "ui/ui_title_frames.png",
+ "frameWidth": 2164,
+ "frameHeight": 366,
+ "cols": 1,
+ "rows": 2,
+ "frames": 2,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "item_rects_in_cell": [
+  {
+   "x": 72,
+   "y": 8,
+   "w": 2020,
+   "h": 350
+  },
+  {
+   "x": 8,
+   "y": 33,
+   "w": 2148,
+   "h": 300
+  }
+ ],
+ "export_scale": "original"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "vfx_discovery_sparkle",
+ "source_index": 79,
+ "source_file": "visual effect/Golden discovery sparkle animation sheet.png",
+ "file": "vfx/vfx_discovery_sparkle.png",
+ "frameWidth": 226,
+ "frameHeight": 253,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}
