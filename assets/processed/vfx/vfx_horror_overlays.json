@@ -1,0 +1,12 @@
+{
+ "id": "vfx_horror_overlays",
+ "source_index": 82,
+ "file": "vfx/vfx_horror_overlays.png",
+ "frameWidth": 543,
+ "frameHeight": 362,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "stretch to full screen; dark edges are intentional"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "vfx_lantern_glow",
+ "source_index": 77,
+ "source_file": "visual effect/Eight-Frame Amber Lantern Glow Spritesheet.png",
+ "file": "vfx/vfx_lantern_glow.png",
+ "frameWidth": 443,
+ "frameHeight": 443,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

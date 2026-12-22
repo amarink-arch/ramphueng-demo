@@ -1,0 +1,13 @@
+{
+ "id": "vfx_shadow_aura",
+ "source_index": 81,
+ "source_file": "visual effect/Midnight shadow aura sprite sheet-2.png",
+ "file": "vfx/vfx_shadow_aura.png",
+ "frameWidth": 361,
+ "frameHeight": 283,
+ "cols": 4,
+ "rows": 3,
+ "frames": 12,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "vfx_spirit_mist",
+ "source_index": 78,
+ "source_file": "visual effect/Ethereal Spirit Mist Spritesheet-1.png",
+ "file": "vfx/vfx_spirit_mist.png",
+ "frameWidth": 196,
+ "frameHeight": 330,
+ "cols": 4,
+ "rows": 3,
+ "frames": 12,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

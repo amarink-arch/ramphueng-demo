@@ -1,0 +1,90 @@
+{
+ "id": "vfx_particles",
+ "source_index": 83,
+ "source_file": "visual effect/Thai Gothic Spectral Particle Atlas.png",
+ "file": "vfx/vfx_particles.png",
+ "frameWidth": 160,
+ "frameHeight": 144,
+ "cols": 4,
+ "rows": 3,
+ "frames": 12,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.5
+ },
+ "item_rects_in_cell": [
+  {
+   "x": 45,
+   "y": 39,
+   "w": 69,
+   "h": 66
+  },
+  {
+   "x": 35,
+   "y": 27,
+   "w": 89,
+   "h": 89
+  },
+  {
+   "x": 43,
+   "y": 36,
+   "w": 73,
+   "h": 71
+  },
+  {
+   "x": 45,
+   "y": 38,
+   "w": 69,
+   "h": 68
+  },
+  {
+   "x": 37,
+   "y": 33,
+   "w": 86,
+   "h": 78
+  },
+  {
+   "x": 30,
+   "y": 23,
+   "w": 99,
+   "h": 97
+  },
+  {
+   "x": 36,
+   "y": 34,
+   "w": 87,
+   "h": 76
+  },
+  {
+   "x": 8,
+   "y": 10,
+   "w": 144,
+   "h": 124
+  },
+  {
+   "x": 54,
+   "y": 47,
+   "w": 51,
+   "h": 50
+  },
+  {
+   "x": 28,
+   "y": 21,
+   "w": 103,
+   "h": 101
+  },
+  {
+   "x": 28,
+   "y": 21,
+   "w": 103,
+   "h": 102
+  },
+  {
+   "x": 16,
+   "y": 8,
+   "w": 127,
+   "h": 128
+  }
+ ],
+ "export_scale": "original"
+}

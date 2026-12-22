@@ -1,0 +1,13 @@
+{
+ "id": "vfx_safe_zone_aura",
+ "source_index": 76,
+ "source_file": "visual effect/Amber Lotus Safe Zone Aura.png",
+ "file": "vfx/vfx_safe_zone_aura.png",
+ "frameWidth": 349,
+ "frameHeight": 224,
+ "cols": 4,
+ "rows": 3,
+ "frames": 12,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}
