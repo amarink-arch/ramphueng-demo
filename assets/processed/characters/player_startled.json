@@ -1,0 +1,29 @@
+{
+ "id": "player_startled",
+ "source_index": 55,
+ "source_file": "ตัวละครภาคิน/Phakin’s Four-Direction Startled Sprite Sheet.png",
+ "file": "characters/player_startled.png",
+ "frameWidth": 256,
+ "frameHeight": 256,
+ "cols": 4,
+ "rows": 4,
+ "frames": 16,
+ "directions": [
+  "down",
+  "left",
+  "right",
+  "up"
+ ],
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9531
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.6542,
+ "qa": {
+  "foot_spread_px": 0,
+  "anchor_x_spread_px": 1.0,
+  "clipped_frames": 0
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "enemy_shadow_float_b",
+ "source_index": 31,
+ "source_file": "NPC/เงามรณะพิกเซลสี่ทิศ.png",
+ "file": "enemies/enemy_shadow_float_b.png",
+ "frameWidth": 320,
+ "frameHeight": 320,
+ "cols": 4,
+ "rows": 4,
+ "frames": 16,
+ "directions": [
+  "down",
+  "left",
+  "right",
+  "up"
+ ],
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9625
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.6299,
+ "qa": {
+  "foot_spread_px": 1,
+  "anchor_x_spread_px": 0.8,
+  "clipped_frames": 0
+ }
+}

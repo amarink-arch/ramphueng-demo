@@ -1,0 +1,24 @@
+{
+ "id": "npc_caretaker_point",
+ "source_index": 15,
+ "source_file": "NPC/ผู้ดูแลชี้ทางในความเงียบ.png",
+ "file": "npc/npc_caretaker_point.png",
+ "frameWidth": 256,
+ "frameHeight": 256,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "directions": null,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9531
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.4495,
+ "qa": {
+  "foot_spread_px": 0,
+  "anchor_x_spread_px": 0.5,
+  "clipped_frames": 0
+ }
+}

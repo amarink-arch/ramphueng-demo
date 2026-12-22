@@ -1,0 +1,24 @@
+{
+ "id": "npc_buffalo_graze",
+ "source_index": 43,
+ "source_file": "NPC/แอนิเมชันควายไทยแทะเล็มแบบพิกเซล 8 เฟรม.png",
+ "file": "npc/npc_buffalo_graze.png",
+ "frameWidth": 384,
+ "frameHeight": 256,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "directions": null,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9531
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.5597,
+ "qa": {
+  "foot_spread_px": 0,
+  "anchor_x_spread_px": 0.9,
+  "clipped_frames": 0
+ }
+}
