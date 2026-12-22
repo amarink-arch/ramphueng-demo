@@ -1,0 +1,24 @@
+{
+ "id": "npc_farmer_talk",
+ "source_index": 11,
+ "source_file": "NPC/ชาวนาไทยถือจอบกำลังสนทนา.png",
+ "file": "npc/npc_farmer_talk.png",
+ "frameWidth": 256,
+ "frameHeight": 256,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "directions": null,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9531
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.4034,
+ "qa": {
+  "foot_spread_px": 1,
+  "anchor_x_spread_px": 0.2,
+  "clipped_frames": 0
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "npc_caretaker_walk",
+ "source_index": 14,
+ "source_file": "NPC/ผู้ดูแลชราเดินสี่ทิศ.png",
+ "file": "npc/npc_caretaker_walk.png",
+ "frameWidth": 256,
+ "frameHeight": 256,
+ "cols": 6,
+ "rows": 4,
+ "frames": 24,
+ "directions": [
+  "down",
+  "left",
+  "right",
+  "up"
+ ],
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9531
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.7824,
+ "qa": {
+  "foot_spread_px": 1,
+  "anchor_x_spread_px": 1.0,
+  "clipped_frames": 0
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "npc_farmer_walk",
+ "source_index": 38,
+ "source_file": "NPC/แอตลาสพิกเซลชาวนาไทยเดิน 4 ทิศ.png",
+ "file": "npc/npc_farmer_walk.png",
+ "frameWidth": 256,
+ "frameHeight": 256,
+ "cols": 6,
+ "rows": 4,
+ "frames": 24,
+ "directions": [
+  "down",
+  "left",
+  "right",
+  "up"
+ ],
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9531
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.8246,
+ "qa": {
+  "foot_spread_px": 3,
+  "anchor_x_spread_px": 0.9,
+  "clipped_frames": 0
+ }
+}

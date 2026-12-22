@@ -1,0 +1,13 @@
+{
+ "id": "obj_candle_flame",
+ "source_index": 1,
+ "source_file": "Interactive Objects/CANDLE_Flame_8F.png",
+ "file": "objects/obj_candle_flame.png",
+ "frameWidth": 35,
+ "frameHeight": 73,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "npc_owl_perch",
+ "source_index": 13,
+ "source_file": "NPC/นกเค้าแมวโรงนาเกาะนิ่งแปดเฟรม-3.png",
+ "file": "npc/npc_owl_perch.png",
+ "frameWidth": 128,
+ "frameHeight": 128,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "directions": null,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9062
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.2099,
+ "qa": {
+  "foot_spread_px": 1,
+  "anchor_x_spread_px": 0.6,
+  "clipped_frames": 0
+ }
+}

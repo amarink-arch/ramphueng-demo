@@ -1,0 +1,13 @@
+{
+ "id": "obj_bell_rope_sway",
+ "source_index": 0,
+ "source_file": "Interactive Objects/BELL_ROPE_Hanging_Sway_8F.png",
+ "file": "objects/obj_bell_rope_sway.png",
+ "frameWidth": 118,
+ "frameHeight": 381,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

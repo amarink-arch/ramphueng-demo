@@ -1,0 +1,24 @@
+{
+ "id": "npc_owl_screech",
+ "source_index": 22,
+ "source_file": "NPC/สไปรต์ชีตนกฮูกโรงนาร้องเรียก.png",
+ "file": "npc/npc_owl_screech.png",
+ "frameWidth": 192,
+ "frameHeight": 128,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "directions": null,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9062
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.2081,
+ "qa": {
+  "foot_spread_px": 0,
+  "anchor_x_spread_px": 0.7,
+  "clipped_frames": 0
+ }
+}

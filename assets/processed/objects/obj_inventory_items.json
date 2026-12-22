@@ -1,0 +1,90 @@
+{
+ "id": "obj_inventory_items",
+ "source_index": 7,
+ "source_file": "Interactive Objects/PLAYER_Inventory_Items_12F.png",
+ "file": "objects/obj_inventory_items.png",
+ "frameWidth": 368,
+ "frameHeight": 335,
+ "cols": 4,
+ "rows": 3,
+ "frames": 12,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9761
+ },
+ "item_rects_in_cell": [
+  {
+   "x": 114,
+   "y": 19,
+   "w": 140,
+   "h": 308
+  },
+  {
+   "x": 113,
+   "y": 18,
+   "w": 141,
+   "h": 309
+  },
+  {
+   "x": 69,
+   "y": 58,
+   "w": 229,
+   "h": 269
+  },
+  {
+   "x": 15,
+   "y": 99,
+   "w": 337,
+   "h": 228
+  },
+  {
+   "x": 54,
+   "y": 202,
+   "w": 259,
+   "h": 125
+  },
+  {
+   "x": 53,
+   "y": 8,
+   "w": 261,
+   "h": 319
+  },
+  {
+   "x": 120,
+   "y": 65,
+   "w": 128,
+   "h": 262
+  },
+  {
+   "x": 112,
+   "y": 64,
+   "w": 144,
+   "h": 263
+  },
+  {
+   "x": 118,
+   "y": 59,
+   "w": 132,
+   "h": 268
+  },
+  {
+   "x": 8,
+   "y": 59,
+   "w": 352,
+   "h": 268
+  },
+  {
+   "x": 98,
+   "y": 44,
+   "w": 172,
+   "h": 283
+  },
+  {
+   "x": 25,
+   "y": 85,
+   "w": 317,
+   "h": 242
+  }
+ ],
+ "export_scale": "original"
+}

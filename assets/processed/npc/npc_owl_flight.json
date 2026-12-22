@@ -1,0 +1,24 @@
+{
+ "id": "npc_owl_flight",
+ "source_index": 21,
+ "source_file": "NPC/สไปรต์ชีตนกฮูกโรงนา 24 ท่า-2.png",
+ "file": "npc/npc_owl_flight.png",
+ "frameWidth": 256,
+ "frameHeight": 192,
+ "cols": 6,
+ "rows": 4,
+ "frames": 24,
+ "directions": null,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9375
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.8426,
+ "qa": {
+  "foot_spread_px": 32,
+  "anchor_x_spread_px": 49.5,
+  "clipped_frames": 0
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "obj_cemetery_props",
+ "source_index": 2,
+ "source_file": "Interactive Objects/CEMETERY_Interactive_Objects_12F.png",
+ "file": "objects/obj_cemetery_props.png",
+ "frameWidth": 306,
+ "frameHeight": 321,
+ "cols": 4,
+ "rows": 3,
+ "frames": 12,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9751
+ },
+ "item_rects_in_cell": [
+  {
+   "x": 39,
+   "y": 50,
+   "w": 227,
+   "h": 263
+  },
+  {
+   "x": 29,
+   "y": 74,
+   "w": 248,
+   "h": 239
+  },
+  {
+   "x": 17,
+   "y": 104,
+   "w": 272,
+   "h": 209
+  },
+  {
+   "x": 66,
+   "y": 27,
+   "w": 173,
+   "h": 286
+  },
+  {
+   "x": 22,
+   "y": 69,
+   "w": 261,
+   "h": 244
+  },
+  {
+   "x": 24,
+   "y": 118,
+   "w": 257,
+   "h": 195
+  },
+  {
+   "x": 18,
+   "y": 118,
+   "w": 270,
+   "h": 195
+  },
+  {
+   "x": 8,
+   "y": 111,
+   "w": 290,
+   "h": 202
+  },
+  {
+   "x": 33,
+   "y": 72,
+   "w": 239,
+   "h": 241
+  },
+  {
+   "x": 70,
+   "y": 8,
+   "w": 165,
+   "h": 305
+  },
+  {
+   "x": 70,
+   "y": 8,
+   "w": 165,
+   "h": 305
+  },
+  {
+   "x": 26,
+   "y": 126,
+   "w": 254,
+   "h": 187
+  }
+ ],
+ "export_scale": "original"
+}

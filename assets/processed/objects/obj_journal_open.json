@@ -1,0 +1,13 @@
+{
+ "id": "obj_journal_open",
+ "source_index": 3,
+ "source_file": "Interactive Objects/JOURNAL_Opening_8F.png",
+ "file": "objects/obj_journal_open.png",
+ "frameWidth": 384,
+ "frameHeight": 324,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}
