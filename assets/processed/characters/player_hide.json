@@ -1,0 +1,24 @@
+{
+ "id": "player_hide",
+ "source_index": 64,
+ "source_file": "ตัวละครภาคิน/สไปรต์ชีตท่าซ่อนตัวของ PHAKIN-2.png",
+ "file": "characters/player_hide.png",
+ "frameWidth": 256,
+ "frameHeight": 256,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "directions": null,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9531
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.4034,
+ "qa": {
+  "foot_spread_px": 1,
+  "anchor_x_spread_px": 1.0,
+  "clipped_frames": 0
+ }
+}

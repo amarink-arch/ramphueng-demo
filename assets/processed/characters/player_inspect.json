@@ -1,0 +1,29 @@
+{
+ "id": "player_inspect",
+ "source_index": 47,
+ "source_file": "ตัวละครภาคิน/Four-way lantern inspection sprite sheet.png",
+ "file": "characters/player_inspect.png",
+ "frameWidth": 256,
+ "frameHeight": 256,
+ "cols": 6,
+ "rows": 4,
+ "frames": 24,
+ "directions": [
+  "down",
+  "left",
+  "right",
+  "up"
+ ],
+ "pivot": {
+  "x": 0.5,
+  "y": 0.9531
+ },
+ "export_scale": "2x",
+ "display_scale": 0.5,
+ "scale_from_original": 0.7821,
+ "qa": {
+  "foot_spread_px": 0,
+  "anchor_x_spread_px": 0.9,
+  "clipped_frames": 0
+ }
+}
