@@ -1,0 +1,90 @@
+{
+ "id": "obj_temple_props",
+ "source_index": 9,
+ "source_file": "Interactive Objects/THAI_TEMPLE_Interactive_Objects_12F.png",
+ "file": "objects/obj_temple_props.png",
+ "frameWidth": 315,
+ "frameHeight": 381,
+ "cols": 4,
+ "rows": 3,
+ "frames": 12,
+ "pivot": {
+  "x": 0.5,
+  "y": 0.979
+ },
+ "item_rects_in_cell": [
+  {
+   "x": 31,
+   "y": 11,
+   "w": 253,
+   "h": 362
+  },
+  {
+   "x": 134,
+   "y": 8,
+   "w": 47,
+   "h": 365
+  },
+  {
+   "x": 8,
+   "y": 172,
+   "w": 299,
+   "h": 201
+  },
+  {
+   "x": 9,
+   "y": 174,
+   "w": 297,
+   "h": 199
+  },
+  {
+   "x": 17,
+   "y": 131,
+   "w": 281,
+   "h": 242
+  },
+  {
+   "x": 106,
+   "y": 79,
+   "w": 102,
+   "h": 294
+  },
+  {
+   "x": 122,
+   "y": 138,
+   "w": 71,
+   "h": 235
+  },
+  {
+   "x": 122,
+   "y": 91,
+   "w": 70,
+   "h": 282
+  },
+  {
+   "x": 26,
+   "y": 71,
+   "w": 262,
+   "h": 302
+  },
+  {
+   "x": 38,
+   "y": 116,
+   "w": 239,
+   "h": 257
+  },
+  {
+   "x": 17,
+   "y": 147,
+   "w": 281,
+   "h": 226
+  },
+  {
+   "x": 24,
+   "y": 169,
+   "w": 267,
+   "h": 204
+  }
+ ],
+ "export_scale": "original"
+}

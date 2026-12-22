@@ -1,0 +1,13 @@
+{
+ "id": "obj_parchment_reconstruct",
+ "source_index": 6,
+ "source_file": "Interactive Objects/PARCHMENT_Reconstruction_8F.png",
+ "file": "objects/obj_parchment_reconstruct.png",
+ "frameWidth": 503,
+ "frameHeight": 306,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

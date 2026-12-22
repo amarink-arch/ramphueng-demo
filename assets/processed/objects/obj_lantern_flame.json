@@ -1,0 +1,13 @@
+{
+ "id": "obj_lantern_flame",
+ "source_index": 4,
+ "source_file": "Interactive Objects/LANTERN_Flame_8F.png",
+ "file": "objects/obj_lantern_flame.png",
+ "frameWidth": 49,
+ "frameHeight": 86,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

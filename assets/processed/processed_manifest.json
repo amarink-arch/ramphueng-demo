@@ -1,0 +1,2988 @@
+{
+ "characters": [
+  {
+   "id": "player_idle",
+   "source_index": 45,
+   "source_file": "ตัวละครภาคิน/Four-direction lantern idle sprite sheet.png",
+   "file": "characters/player_idle.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.5872,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_walk",
+   "source_index": 51,
+   "source_file": "ตัวละครภาคิน/Phakin's four-way lantern walk cycle.png",
+   "file": "characters/player_walk.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.8348,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_run",
+   "source_index": 58,
+   "source_file": "ตัวละครภาคิน/Phakin’s four-direction lantern run.png",
+   "file": "characters/player_run.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.821,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_crouch_idle",
+   "source_index": 52,
+   "source_file": "ตัวละครภาคิน/Phakin's stealth crouch lantern sprite sheet.png",
+   "file": "characters/player_crouch_idle.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4605,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_stealth_walk",
+   "source_index": 50,
+   "source_file": "ตัวละครภาคิน/Phakin's Four-Direction Stealth Walk.png",
+   "file": "characters/player_stealth_walk.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.5258,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_inspect",
+   "source_index": 47,
+   "source_file": "ตัวละครภาคิน/Four-way lantern inspection sprite sheet.png",
+   "file": "characters/player_inspect.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.7821,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_pickup",
+   "source_index": 48,
+   "source_file": "ตัวละครภาคิน/Phakin's Four-Direction Pickup Sprite Sheet.png",
+   "file": "characters/player_pickup.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.8067,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_door_push",
+   "source_index": 44,
+   "source_file": "ตัวละครภาคิน/Four-Direction Door Push Sprite Sheet.png",
+   "file": "characters/player_door_push.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.7773,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_fear_idle",
+   "source_index": 54,
+   "source_file": "ตัวละครภาคิน/Phakin’s Four-Direction Fear Idle Sprite Sheet.png",
+   "file": "characters/player_fear_idle.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.6621,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_startled",
+   "source_index": 55,
+   "source_file": "ตัวละครภาคิน/Phakin’s Four-Direction Startled Sprite Sheet.png",
+   "file": "characters/player_startled.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.6542,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_look_around",
+   "source_index": 67,
+   "source_file": "ตัวละครภาคิน/สไปรต์ชีตภาคินหันมองทั้งสี่ทิศ-1.png",
+   "file": "characters/player_look_around.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.6443,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_read",
+   "source_index": 53,
+   "source_file": "ตัวละครภาคิน/Phakin’s Eight-Frame Journal Animation.png",
+   "file": "characters/player_read.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4507,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_bell_rope",
+   "source_index": 57,
+   "source_file": "ตัวละครภาคิน/Phakin’s Rear-View Bell Rope Animation.png",
+   "file": "characters/player_bell_rope.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4582,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_kneel",
+   "source_index": 61,
+   "source_file": "ตัวละครภาคิน/พาคินคุกเข่าพร้อมโคมไฟ.png",
+   "file": "characters/player_kneel.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.3943,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.7,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_breathless",
+   "source_index": 63,
+   "source_file": "ตัวละครภาคิน/ภาคินหายใจหอบพร้อมโคมทองแดง.png",
+   "file": "characters/player_breathless.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4053,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.6,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_hide",
+   "source_index": 64,
+   "source_file": "ตัวละครภาคิน/สไปรต์ชีตท่าซ่อนตัวของ PHAKIN-2.png",
+   "file": "characters/player_hide.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4034,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_stumble",
+   "source_index": 65,
+   "source_file": "ตัวละครภาคิน/สไปรต์ชีตพาคินสะดุดล้ม 8 เฟรม.png",
+   "file": "characters/player_stumble.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4593,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.8,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_pray",
+   "source_index": 66,
+   "source_file": "ตัวละครภาคิน/สไปรต์ชีตพาคินไหว้รำลึก 8 เฟรม.png",
+   "file": "characters/player_pray.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4229,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.6,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "player_get_up",
+   "source_index": 68,
+   "source_file": "ตัวละครภาคิน/สไปรต์ชีตแอนิเมชันลุกขึ้นของผาคิน.png",
+   "file": "characters/player_get_up.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4248,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.8,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_farmer_walk",
+   "source_index": 38,
+   "source_file": "NPC/แอตลาสพิกเซลชาวนาไทยเดิน 4 ทิศ.png",
+   "file": "npc/npc_farmer_walk.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.8246,
+   "qa": {
+    "foot_spread_px": 3,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_farmer_idle",
+   "source_index": 10,
+   "source_file": "NPC/ชาวนารำพึงแบบพิกเซล 4 ทิศ.png",
+   "file": "npc/npc_farmer_idle.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.5473,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_farmer_talk",
+   "source_index": 11,
+   "source_file": "NPC/ชาวนาไทยถือจอบกำลังสนทนา.png",
+   "file": "npc/npc_farmer_talk.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4034,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.2,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_villager_walk_a",
+   "source_index": 41,
+   "source_file": "NPC/แอตลาสสไปรต์ชาวบ้านรำพึงเดินสี่ทิศ-1.png",
+   "file": "npc/npc_villager_walk_a.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.7895,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_villager_walk_b",
+   "source_index": 42,
+   "source_file": "NPC/แอตลาสสไปรต์หญิงไทยเดินถือกระจาด-2.png",
+   "file": "npc/npc_villager_walk_b.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.7709,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_villager_idle",
+   "source_index": 27,
+   "source_file": "NPC/สไปรต์หญิงชาวนาไทยสี่ทิศ.png",
+   "file": "npc/npc_villager_idle.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.521,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_caretaker_walk",
+   "source_index": 14,
+   "source_file": "NPC/ผู้ดูแลชราเดินสี่ทิศ.png",
+   "file": "npc/npc_caretaker_walk.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.7824,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_caretaker_idle",
+   "source_index": 23,
+   "source_file": "NPC/สไปรต์ชีตผู้ดูแลชรา 16 เฟรม.png",
+   "file": "npc/npc_caretaker_idle.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.6117,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.7,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_caretaker_point",
+   "source_index": 15,
+   "source_file": "NPC/ผู้ดูแลชี้ทางในความเงียบ.png",
+   "file": "npc/npc_caretaker_point.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4495,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.5,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_caretaker_fade",
+   "source_index": 17,
+   "source_file": "NPC/ผู้ดูแลสุสานเลือนหายใน 8 เฟรม.png",
+   "file": "npc/npc_caretaker_fade.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 6,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.4238,
+   "qa": {
+    "foot_spread_px": 60,
+    "anchor_x_spread_px": 25.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_buffalo_walk",
+   "source_index": 19,
+   "source_file": "NPC/สไปรต์ชีตควายไทยเดิน 24 เฟส-3.png",
+   "file": "npc/npc_buffalo_walk.png",
+   "frameWidth": 384,
+   "frameHeight": 256,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.9375,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_buffalo_graze",
+   "source_index": 43,
+   "source_file": "NPC/แอนิเมชันควายไทยแทะเล็มแบบพิกเซล 8 เฟรม.png",
+   "file": "npc/npc_buffalo_graze.png",
+   "frameWidth": 384,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9531
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.5597,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_owl_perch",
+   "source_index": 13,
+   "source_file": "NPC/นกเค้าแมวโรงนาเกาะนิ่งแปดเฟรม-3.png",
+   "file": "npc/npc_owl_perch.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9062
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.2099,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.6,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_owl_headturn",
+   "source_index": 24,
+   "source_file": "NPC/สไปรต์ชีตหันหัวนกเค้าแมวโรงนา 8 เฟรม.png",
+   "file": "npc/npc_owl_headturn.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9062
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.1787,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.3,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_owl_screech",
+   "source_index": 22,
+   "source_file": "NPC/สไปรต์ชีตนกฮูกโรงนาร้องเรียก.png",
+   "file": "npc/npc_owl_screech.png",
+   "frameWidth": 192,
+   "frameHeight": 128,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9062
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.2081,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.7,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "npc_owl_flight",
+   "source_index": 21,
+   "source_file": "NPC/สไปรต์ชีตนกฮูกโรงนา 24 ท่า-2.png",
+   "file": "npc/npc_owl_flight.png",
+   "frameWidth": 256,
+   "frameHeight": 192,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9375
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.8426,
+   "qa": {
+    "foot_spread_px": 32,
+    "anchor_x_spread_px": 49.5,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "enemy_shadow_float",
+   "source_index": 25,
+   "source_file": "NPC/สไปรต์ชีตเงามรณะล่องลอยสี่ทิศ.png",
+   "file": "enemies/enemy_shadow_float.png",
+   "frameWidth": 320,
+   "frameHeight": 320,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9625
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.7251,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "enemy_shadow_float_b",
+   "source_index": 31,
+   "source_file": "NPC/เงามรณะพิกเซลสี่ทิศ.png",
+   "file": "enemies/enemy_shadow_float_b.png",
+   "frameWidth": 320,
+   "frameHeight": 320,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9625
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.6299,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 0.8,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "enemy_shadow_reach",
+   "source_index": 29,
+   "source_file": "NPC/สไปรต์เงาไร้หน้าเอื้อมมือสี่ทิศ-2.png",
+   "file": "enemies/enemy_shadow_reach.png",
+   "frameWidth": 320,
+   "frameHeight": 320,
+   "cols": 6,
+   "rows": 4,
+   "frames": 24,
+   "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9625
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.9979,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 1.0,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "enemy_shadow_search",
+   "source_index": 34,
+   "source_file": "NPC/แปดจังหวะเงามรณะออกค้นหา.png",
+   "file": "enemies/enemy_shadow_search.png",
+   "frameWidth": 320,
+   "frameHeight": 320,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9625
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.5172,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.7,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "enemy_shadow_menace",
+   "source_index": 32,
+   "source_file": "NPC/เงามรณะร่ายรำแปดเฟรม.png",
+   "file": "enemies/enemy_shadow_menace.png",
+   "frameWidth": 384,
+   "frameHeight": 320,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9625
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.5418,
+   "qa": {
+    "foot_spread_px": 0,
+    "anchor_x_spread_px": 0.9,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "enemy_shadow_form",
+   "source_index": 30,
+   "source_file": "NPC/เงามรณะก่อร่างในแปดเฟรม.png",
+   "file": "enemies/enemy_shadow_form.png",
+   "frameWidth": 320,
+   "frameHeight": 320,
+   "cols": 4,
+   "rows": 2,
+   "frames": 7,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9625
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.6154,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 7.8,
+    "clipped_frames": 0
+   }
+  },
+  {
+   "id": "enemy_shadow_vanish",
+   "source_index": 26,
+   "source_file": "NPC/สไปรต์ชีตเงามรณะหายตัว 8 เฟรม.png",
+   "file": "enemies/enemy_shadow_vanish.png",
+   "frameWidth": 320,
+   "frameHeight": 320,
+   "cols": 4,
+   "rows": 2,
+   "frames": 7,
+   "directions": null,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9625
+   },
+   "export_scale": "2x",
+   "display_scale": 0.5,
+   "scale_from_original": 0.5263,
+   "qa": {
+    "foot_spread_px": 1,
+    "anchor_x_spread_px": 10.2,
+    "clipped_frames": 0
+   }
+  }
+ ],
+ "objects": [
+  {
+   "id": "obj_bell_rope_sway",
+   "source_index": 0,
+   "source_file": "Interactive Objects/BELL_ROPE_Hanging_Sway_8F.png",
+   "file": "objects/obj_bell_rope_sway.png",
+   "frameWidth": 118,
+   "frameHeight": 381,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "obj_candle_flame",
+   "source_index": 1,
+   "source_file": "Interactive Objects/CANDLE_Flame_8F.png",
+   "file": "objects/obj_candle_flame.png",
+   "frameWidth": 35,
+   "frameHeight": 73,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "obj_journal_open",
+   "source_index": 3,
+   "source_file": "Interactive Objects/JOURNAL_Opening_8F.png",
+   "file": "objects/obj_journal_open.png",
+   "frameWidth": 384,
+   "frameHeight": 324,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "obj_lantern_flame",
+   "source_index": 4,
+   "source_file": "Interactive Objects/LANTERN_Flame_8F.png",
+   "file": "objects/obj_lantern_flame.png",
+   "frameWidth": 49,
+   "frameHeight": 86,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "obj_parchment_reconstruct",
+   "source_index": 6,
+   "source_file": "Interactive Objects/PARCHMENT_Reconstruction_8F.png",
+   "file": "objects/obj_parchment_reconstruct.png",
+   "frameWidth": 503,
+   "frameHeight": 306,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "obj_temple_bell_swing",
+   "source_index": 8,
+   "source_file": "Interactive Objects/TEMPLE_BELL_Swing_8F.png",
+   "file": "objects/obj_temple_bell_swing.png",
+   "frameWidth": 395,
+   "frameHeight": 380,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "obj_wooden_gate_doors",
+   "source_index": 89,
+   "source_file": "แผนที่/สไปรต์ชีตประตูไม้โบราณไทย 8 เฟรม.png",
+   "file": "objects/obj_wooden_gate_doors.png",
+   "frameWidth": 347,
+   "frameHeight": 437,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "vfx_safe_zone_aura",
+   "source_index": 76,
+   "source_file": "visual effect/Amber Lotus Safe Zone Aura.png",
+   "file": "vfx/vfx_safe_zone_aura.png",
+   "frameWidth": 349,
+   "frameHeight": 224,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "vfx_lantern_glow",
+   "source_index": 77,
+   "source_file": "visual effect/Eight-Frame Amber Lantern Glow Spritesheet.png",
+   "file": "vfx/vfx_lantern_glow.png",
+   "frameWidth": 443,
+   "frameHeight": 443,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "vfx_spirit_mist",
+   "source_index": 78,
+   "source_file": "visual effect/Ethereal Spirit Mist Spritesheet-1.png",
+   "file": "vfx/vfx_spirit_mist.png",
+   "frameWidth": 196,
+   "frameHeight": 330,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "vfx_discovery_sparkle",
+   "source_index": 79,
+   "source_file": "visual effect/Golden discovery sparkle animation sheet.png",
+   "file": "vfx/vfx_discovery_sparkle.png",
+   "frameWidth": 226,
+   "frameHeight": 253,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "vfx_cemetery_fog",
+   "source_index": 80,
+   "source_file": "visual effect/Midnight Cemetery Fog Sprite Sheet.png",
+   "file": "vfx/vfx_cemetery_fog.png",
+   "frameWidth": 352,
+   "frameHeight": 122,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "vfx_shadow_aura",
+   "source_index": 81,
+   "source_file": "visual effect/Midnight shadow aura sprite sheet-2.png",
+   "file": "vfx/vfx_shadow_aura.png",
+   "frameWidth": 361,
+   "frameHeight": 283,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "export_scale": "original",
+   "note": "frames cropped with one shared window so the animation motion is preserved"
+  },
+  {
+   "id": "obj_cemetery_props",
+   "source_index": 2,
+   "source_file": "Interactive Objects/CEMETERY_Interactive_Objects_12F.png",
+   "file": "objects/obj_cemetery_props.png",
+   "frameWidth": 306,
+   "frameHeight": 321,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9751
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 39,
+     "y": 50,
+     "w": 227,
+     "h": 263
+    },
+    {
+     "x": 29,
+     "y": 74,
+     "w": 248,
+     "h": 239
+    },
+    {
+     "x": 17,
+     "y": 104,
+     "w": 272,
+     "h": 209
+    },
+    {
+     "x": 66,
+     "y": 27,
+     "w": 173,
+     "h": 286
+    },
+    {
+     "x": 22,
+     "y": 69,
+     "w": 261,
+     "h": 244
+    },
+    {
+     "x": 24,
+     "y": 118,
+     "w": 257,
+     "h": 195
+    },
+    {
+     "x": 18,
+     "y": 118,
+     "w": 270,
+     "h": 195
+    },
+    {
+     "x": 8,
+     "y": 111,
+     "w": 290,
+     "h": 202
+    },
+    {
+     "x": 33,
+     "y": 72,
+     "w": 239,
+     "h": 241
+    },
+    {
+     "x": 70,
+     "y": 8,
+     "w": 165,
+     "h": 305
+    },
+    {
+     "x": 70,
+     "y": 8,
+     "w": 165,
+     "h": 305
+    },
+    {
+     "x": 26,
+     "y": 126,
+     "w": 254,
+     "h": 187
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "obj_literature_puzzle",
+   "source_index": 5,
+   "source_file": "Interactive Objects/LITERATURE_Puzzle_Objects_12F.png",
+   "file": "objects/obj_literature_puzzle.png",
+   "frameWidth": 339,
+   "frameHeight": 378,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9788
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 8,
+     "y": 174,
+     "w": 322,
+     "h": 196
+    },
+    {
+     "x": 13,
+     "y": 84,
+     "w": 312,
+     "h": 286
+    },
+    {
+     "x": 13,
+     "y": 93,
+     "w": 312,
+     "h": 277
+    },
+    {
+     "x": 8,
+     "y": 165,
+     "w": 323,
+     "h": 205
+    },
+    {
+     "x": 43,
+     "y": 8,
+     "w": 253,
+     "h": 362
+    },
+    {
+     "x": 8,
+     "y": 177,
+     "w": 322,
+     "h": 193
+    },
+    {
+     "x": 19,
+     "y": 203,
+     "w": 300,
+     "h": 167
+    },
+    {
+     "x": 84,
+     "y": 62,
+     "w": 170,
+     "h": 308
+    },
+    {
+     "x": 37,
+     "y": 78,
+     "w": 265,
+     "h": 292
+    },
+    {
+     "x": 10,
+     "y": 117,
+     "w": 318,
+     "h": 253
+    },
+    {
+     "x": 21,
+     "y": 134,
+     "w": 296,
+     "h": 236
+    },
+    {
+     "x": 23,
+     "y": 51,
+     "w": 293,
+     "h": 319
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "obj_inventory_items",
+   "source_index": 7,
+   "source_file": "Interactive Objects/PLAYER_Inventory_Items_12F.png",
+   "file": "objects/obj_inventory_items.png",
+   "frameWidth": 368,
+   "frameHeight": 335,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9761
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 114,
+     "y": 19,
+     "w": 140,
+     "h": 308
+    },
+    {
+     "x": 113,
+     "y": 18,
+     "w": 141,
+     "h": 309
+    },
+    {
+     "x": 69,
+     "y": 58,
+     "w": 229,
+     "h": 269
+    },
+    {
+     "x": 15,
+     "y": 99,
+     "w": 337,
+     "h": 228
+    },
+    {
+     "x": 54,
+     "y": 202,
+     "w": 259,
+     "h": 125
+    },
+    {
+     "x": 53,
+     "y": 8,
+     "w": 261,
+     "h": 319
+    },
+    {
+     "x": 120,
+     "y": 65,
+     "w": 128,
+     "h": 262
+    },
+    {
+     "x": 112,
+     "y": 64,
+     "w": 144,
+     "h": 263
+    },
+    {
+     "x": 118,
+     "y": 59,
+     "w": 132,
+     "h": 268
+    },
+    {
+     "x": 8,
+     "y": 59,
+     "w": 352,
+     "h": 268
+    },
+    {
+     "x": 98,
+     "y": 44,
+     "w": 172,
+     "h": 283
+    },
+    {
+     "x": 25,
+     "y": 85,
+     "w": 317,
+     "h": 242
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "obj_temple_props",
+   "source_index": 9,
+   "source_file": "Interactive Objects/THAI_TEMPLE_Interactive_Objects_12F.png",
+   "file": "objects/obj_temple_props.png",
+   "frameWidth": 315,
+   "frameHeight": 381,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.979
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 31,
+     "y": 11,
+     "w": 253,
+     "h": 362
+    },
+    {
+     "x": 134,
+     "y": 8,
+     "w": 47,
+     "h": 365
+    },
+    {
+     "x": 8,
+     "y": 172,
+     "w": 299,
+     "h": 201
+    },
+    {
+     "x": 9,
+     "y": 174,
+     "w": 297,
+     "h": 199
+    },
+    {
+     "x": 17,
+     "y": 131,
+     "w": 281,
+     "h": 242
+    },
+    {
+     "x": 106,
+     "y": 79,
+     "w": 102,
+     "h": 294
+    },
+    {
+     "x": 122,
+     "y": 138,
+     "w": 71,
+     "h": 235
+    },
+    {
+     "x": 122,
+     "y": 91,
+     "w": 70,
+     "h": 282
+    },
+    {
+     "x": 26,
+     "y": 71,
+     "w": 262,
+     "h": 302
+    },
+    {
+     "x": 38,
+     "y": 116,
+     "w": 239,
+     "h": 257
+    },
+    {
+     "x": 17,
+     "y": 147,
+     "w": 281,
+     "h": 226
+    },
+    {
+     "x": 24,
+     "y": 169,
+     "w": 267,
+     "h": 204
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "props_temple_architecture",
+   "source_index": 94,
+   "source_file": "แผนที่/แผ่นรวมชิ้นส่วนสถาปัตยกรรมวัดไทยโกธิก 12 ชิ้น-1.png",
+   "file": "props/props_temple_architecture.png",
+   "frameWidth": 360,
+   "frameHeight": 349,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9771
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 47,
+     "y": 125,
+     "w": 265,
+     "h": 216
+    },
+    {
+     "x": 50,
+     "y": 124,
+     "w": 260,
+     "h": 217
+    },
+    {
+     "x": 132,
+     "y": 40,
+     "w": 96,
+     "h": 301
+    },
+    {
+     "x": 123,
+     "y": 13,
+     "w": 114,
+     "h": 328
+    },
+    {
+     "x": 13,
+     "y": 88,
+     "w": 333,
+     "h": 253
+    },
+    {
+     "x": 8,
+     "y": 122,
+     "w": 344,
+     "h": 219
+    },
+    {
+     "x": 42,
+     "y": 159,
+     "w": 275,
+     "h": 182
+    },
+    {
+     "x": 44,
+     "y": 151,
+     "w": 271,
+     "h": 190
+    },
+    {
+     "x": 32,
+     "y": 8,
+     "w": 296,
+     "h": 333
+    },
+    {
+     "x": 28,
+     "y": 163,
+     "w": 303,
+     "h": 178
+    },
+    {
+     "x": 39,
+     "y": 200,
+     "w": 281,
+     "h": 141
+    },
+    {
+     "x": 15,
+     "y": 180,
+     "w": 329,
+     "h": 161
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "props_cemetery_nature",
+   "source_index": 96,
+   "source_file": "แผนที่/แอตลาสสไปรต์สุสานไทยกอธิกแบบโมดูลาร์.png",
+   "file": "props/props_cemetery_nature.png",
+   "frameWidth": 366,
+   "frameHeight": 319,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9749
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 12,
+     "y": 57,
+     "w": 342,
+     "h": 254
+    },
+    {
+     "x": 9,
+     "y": 84,
+     "w": 348,
+     "h": 227
+    },
+    {
+     "x": 49,
+     "y": 58,
+     "w": 267,
+     "h": 253
+    },
+    {
+     "x": 44,
+     "y": 44,
+     "w": 277,
+     "h": 267
+    },
+    {
+     "x": 11,
+     "y": 67,
+     "w": 344,
+     "h": 244
+    },
+    {
+     "x": 37,
+     "y": 98,
+     "w": 292,
+     "h": 213
+    },
+    {
+     "x": 55,
+     "y": 88,
+     "w": 255,
+     "h": 223
+    },
+    {
+     "x": 88,
+     "y": 20,
+     "w": 189,
+     "h": 291
+    },
+    {
+     "x": 51,
+     "y": 8,
+     "w": 263,
+     "h": 303
+    },
+    {
+     "x": 8,
+     "y": 131,
+     "w": 350,
+     "h": 180
+    },
+    {
+     "x": 19,
+     "y": 82,
+     "w": 327,
+     "h": 229
+    },
+    {
+     "x": 29,
+     "y": 160,
+     "w": 308,
+     "h": 151
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "props_cemetery_graves",
+   "source_index": 97,
+   "source_file": "แผนที่/แอตลาสแอสเซ็ตสุสานไทยโกธิก.png",
+   "file": "props/props_cemetery_graves.png",
+   "frameWidth": 316,
+   "frameHeight": 312,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9744
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 12,
+     "y": 165,
+     "w": 291,
+     "h": 139
+    },
+    {
+     "x": 8,
+     "y": 160,
+     "w": 299,
+     "h": 144
+    },
+    {
+     "x": 52,
+     "y": 106,
+     "w": 211,
+     "h": 198
+    },
+    {
+     "x": 43,
+     "y": 99,
+     "w": 229,
+     "h": 205
+    },
+    {
+     "x": 31,
+     "y": 8,
+     "w": 253,
+     "h": 296
+    },
+    {
+     "x": 47,
+     "y": 34,
+     "w": 222,
+     "h": 270
+    },
+    {
+     "x": 8,
+     "y": 169,
+     "w": 300,
+     "h": 135
+    },
+    {
+     "x": 24,
+     "y": 142,
+     "w": 268,
+     "h": 162
+    },
+    {
+     "x": 86,
+     "y": 93,
+     "w": 143,
+     "h": 211
+    },
+    {
+     "x": 80,
+     "y": 17,
+     "w": 156,
+     "h": 287
+    },
+    {
+     "x": 79,
+     "y": 87,
+     "w": 157,
+     "h": 217
+    },
+    {
+     "x": 22,
+     "y": 168,
+     "w": 271,
+     "h": 136
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "ui_control_icons",
+   "source_index": 69,
+   "source_file": "UI และหน้าเมนู/Antique bronze RPG control icon atlas.png",
+   "file": "ui/ui_control_icons.png",
+   "frameWidth": 283,
+   "frameHeight": 291,
+   "cols": 4,
+   "rows": 4,
+   "frames": 16,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 8,
+     "y": 9,
+     "w": 267,
+     "h": 272
+    },
+    {
+     "x": 67,
+     "y": 71,
+     "w": 148,
+     "h": 148
+    },
+    {
+     "x": 38,
+     "y": 24,
+     "w": 206,
+     "h": 242
+    },
+    {
+     "x": 13,
+     "y": 17,
+     "w": 256,
+     "h": 256
+    },
+    {
+     "x": 33,
+     "y": 32,
+     "w": 217,
+     "h": 227
+    },
+    {
+     "x": 54,
+     "y": 8,
+     "w": 174,
+     "h": 275
+    },
+    {
+     "x": 27,
+     "y": 43,
+     "w": 229,
+     "h": 204
+    },
+    {
+     "x": 11,
+     "y": 29,
+     "w": 260,
+     "h": 233
+    },
+    {
+     "x": 23,
+     "y": 16,
+     "w": 236,
+     "h": 258
+    },
+    {
+     "x": 54,
+     "y": 50,
+     "w": 175,
+     "h": 190
+    },
+    {
+     "x": 25,
+     "y": 27,
+     "w": 233,
+     "h": 236
+    },
+    {
+     "x": 27,
+     "y": 43,
+     "w": 229,
+     "h": 204
+    },
+    {
+     "x": 47,
+     "y": 42,
+     "w": 189,
+     "h": 207
+    },
+    {
+     "x": 32,
+     "y": 59,
+     "w": 218,
+     "h": 173
+    },
+    {
+     "x": 34,
+     "y": 55,
+     "w": 214,
+     "h": 181
+    },
+    {
+     "x": 42,
+     "y": 44,
+     "w": 198,
+     "h": 202
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "ui_puzzle",
+   "source_index": 71,
+   "source_file": "UI และหน้าเมนู/Thai Gothic Puzzle UI Asset Atlas.png",
+   "file": "ui/ui_puzzle.png",
+   "frameWidth": 342,
+   "frameHeight": 303,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 22,
+     "y": 71,
+     "w": 297,
+     "h": 160
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 315,
+     "h": 154
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 315,
+     "h": 154
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 315,
+     "h": 154
+    },
+    {
+     "x": 40,
+     "y": 8,
+     "w": 261,
+     "h": 286
+    },
+    {
+     "x": 40,
+     "y": 8,
+     "w": 261,
+     "h": 287
+    },
+    {
+     "x": 40,
+     "y": 11,
+     "w": 262,
+     "h": 280
+    },
+    {
+     "x": 8,
+     "y": 40,
+     "w": 326,
+     "h": 222
+    },
+    {
+     "x": 15,
+     "y": 72,
+     "w": 311,
+     "h": 159
+    },
+    {
+     "x": 50,
+     "y": 22,
+     "w": 242,
+     "h": 259
+    },
+    {
+     "x": 49,
+     "y": 36,
+     "w": 244,
+     "h": 231
+    },
+    {
+     "x": 9,
+     "y": 54,
+     "w": 323,
+     "h": 195
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "ui_inventory",
+   "source_index": 72,
+   "source_file": "UI และหน้าเมนู/Thai Gothic inventory UI atlas.png",
+   "file": "ui/ui_inventory.png",
+   "frameWidth": 430,
+   "frameHeight": 315,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 80,
+     "y": 30,
+     "w": 269,
+     "h": 255
+    },
+    {
+     "x": 82,
+     "y": 30,
+     "w": 265,
+     "h": 255
+    },
+    {
+     "x": 80,
+     "y": 23,
+     "w": 269,
+     "h": 269
+    },
+    {
+     "x": 82,
+     "y": 25,
+     "w": 266,
+     "h": 264
+    },
+    {
+     "x": 83,
+     "y": 13,
+     "w": 264,
+     "h": 289
+    },
+    {
+     "x": 82,
+     "y": 8,
+     "w": 265,
+     "h": 299
+    },
+    {
+     "x": 8,
+     "y": 55,
+     "w": 414,
+     "h": 205
+    },
+    {
+     "x": 64,
+     "y": 122,
+     "w": 301,
+     "h": 71
+    },
+    {
+     "x": 67,
+     "y": 45,
+     "w": 295,
+     "h": 224
+    },
+    {
+     "x": 81,
+     "y": 28,
+     "w": 268,
+     "h": 259
+    },
+    {
+     "x": 148,
+     "y": 15,
+     "w": 133,
+     "h": 285
+    },
+    {
+     "x": 109,
+     "y": 55,
+     "w": 211,
+     "h": 205
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "ui_title_frames",
+   "source_index": 73,
+   "source_file": "UI และหน้าเมนู/กรอบชื่อเรื่องกนกบรอนซ์โบราณ.png",
+   "file": "ui/ui_title_frames.png",
+   "frameWidth": 2164,
+   "frameHeight": 366,
+   "cols": 1,
+   "rows": 2,
+   "frames": 2,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 72,
+     "y": 8,
+     "w": 2020,
+     "h": 350
+    },
+    {
+     "x": 8,
+     "y": 33,
+     "w": 2148,
+     "h": 300
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "ui_hud",
+   "source_index": 74,
+   "source_file": "UI และหน้าเมนู/แอตลาส HUD เกมสยองขวัญไทยโบราณ.png",
+   "file": "ui/ui_hud.png",
+   "frameWidth": 348,
+   "frameHeight": 320,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 9,
+     "y": 115,
+     "w": 330,
+     "h": 89
+    },
+    {
+     "x": 23,
+     "y": 137,
+     "w": 302,
+     "h": 46
+    },
+    {
+     "x": 8,
+     "y": 116,
+     "w": 332,
+     "h": 88
+    },
+    {
+     "x": 22,
+     "y": 137,
+     "w": 304,
+     "h": 46
+    },
+    {
+     "x": 99,
+     "y": 22,
+     "w": 149,
+     "h": 275
+    },
+    {
+     "x": 20,
+     "y": 45,
+     "w": 307,
+     "h": 229
+    },
+    {
+     "x": 62,
+     "y": 25,
+     "w": 223,
+     "h": 270
+    },
+    {
+     "x": 58,
+     "y": 38,
+     "w": 232,
+     "h": 243
+    },
+    {
+     "x": 21,
+     "y": 103,
+     "w": 305,
+     "h": 114
+    },
+    {
+     "x": 28,
+     "y": 107,
+     "w": 291,
+     "h": 106
+    },
+    {
+     "x": 69,
+     "y": 8,
+     "w": 210,
+     "h": 304
+    },
+    {
+     "x": 63,
+     "y": 35,
+     "w": 221,
+     "h": 250
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "ui_dialogue",
+   "source_index": 75,
+   "source_file": "UI และหน้าเมนู/แอตลาสบทสนทนาโกธิกไทยโบราณ.png",
+   "file": "ui/ui_dialogue.png",
+   "frameWidth": 429,
+   "frameHeight": 422,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 8,
+     "y": 139,
+     "w": 413,
+     "h": 143
+    },
+    {
+     "x": 47,
+     "y": 154,
+     "w": 334,
+     "h": 113
+    },
+    {
+     "x": 68,
+     "y": 8,
+     "w": 293,
+     "h": 406
+    },
+    {
+     "x": 147,
+     "y": 172,
+     "w": 134,
+     "h": 78
+    },
+    {
+     "x": 10,
+     "y": 148,
+     "w": 409,
+     "h": 125
+    },
+    {
+     "x": 12,
+     "y": 148,
+     "w": 405,
+     "h": 125
+    },
+    {
+     "x": 10,
+     "y": 148,
+     "w": 408,
+     "h": 126
+    },
+    {
+     "x": 11,
+     "y": 148,
+     "w": 406,
+     "h": 125
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "vfx_particles",
+   "source_index": 83,
+   "source_file": "visual effect/Thai Gothic Spectral Particle Atlas.png",
+   "file": "vfx/vfx_particles.png",
+   "frameWidth": 160,
+   "frameHeight": 144,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 45,
+     "y": 39,
+     "w": 69,
+     "h": 66
+    },
+    {
+     "x": 35,
+     "y": 27,
+     "w": 89,
+     "h": 89
+    },
+    {
+     "x": 43,
+     "y": 36,
+     "w": 73,
+     "h": 71
+    },
+    {
+     "x": 45,
+     "y": 38,
+     "w": 69,
+     "h": 68
+    },
+    {
+     "x": 37,
+     "y": 33,
+     "w": 86,
+     "h": 78
+    },
+    {
+     "x": 30,
+     "y": 23,
+     "w": 99,
+     "h": 97
+    },
+    {
+     "x": 36,
+     "y": 34,
+     "w": 87,
+     "h": 76
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "w": 144,
+     "h": 124
+    },
+    {
+     "x": 54,
+     "y": 47,
+     "w": 51,
+     "h": 50
+    },
+    {
+     "x": 28,
+     "y": 21,
+     "w": 103,
+     "h": 101
+    },
+    {
+     "x": 28,
+     "y": 21,
+     "w": 103,
+     "h": 102
+    },
+    {
+     "x": 16,
+     "y": 8,
+     "w": 127,
+     "h": 128
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "portrait_phakin",
+   "source_index": 60,
+   "source_file": "ตัวละครภาคิน/พาคิน_ แปดสีหน้าในพิกเซล.png",
+   "file": "portraits/portrait_phakin.png",
+   "frameWidth": 320,
+   "frameHeight": 506,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 8,
+     "y": 8,
+     "w": 303,
+     "h": 490
+    },
+    {
+     "x": 8,
+     "y": 8,
+     "w": 304,
+     "h": 489
+    },
+    {
+     "x": 8,
+     "y": 8,
+     "w": 304,
+     "h": 489
+    },
+    {
+     "x": 8,
+     "y": 8,
+     "w": 304,
+     "h": 489
+    },
+    {
+     "x": 8,
+     "y": 8,
+     "w": 304,
+     "h": 489
+    },
+    {
+     "x": 8,
+     "y": 8,
+     "w": 304,
+     "h": 489
+    },
+    {
+     "x": 8,
+     "y": 8,
+     "w": 304,
+     "h": 489
+    },
+    {
+     "x": 8,
+     "y": 8,
+     "w": 304,
+     "h": 489
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "portrait_npc",
+   "source_index": 39,
+   "source_file": "NPC/แอตลาสภาพตัวละคร RPG 12 อารมณ์.png",
+   "file": "portraits/portrait_npc.png",
+   "frameWidth": 333,
+   "frameHeight": 381,
+   "cols": 4,
+   "rows": 3,
+   "frames": 12,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "item_rects_in_cell": [
+    {
+     "x": 9,
+     "y": 10,
+     "w": 314,
+     "h": 361
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "w": 316,
+     "h": 361
+    },
+    {
+     "x": 9,
+     "y": 8,
+     "w": 314,
+     "h": 365
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "w": 317,
+     "h": 361
+    },
+    {
+     "x": 34,
+     "y": 11,
+     "w": 264,
+     "h": 359
+    },
+    {
+     "x": 35,
+     "y": 11,
+     "w": 263,
+     "h": 358
+    },
+    {
+     "x": 33,
+     "y": 8,
+     "w": 266,
+     "h": 365
+    },
+    {
+     "x": 34,
+     "y": 8,
+     "w": 264,
+     "h": 364
+    },
+    {
+     "x": 29,
+     "y": 12,
+     "w": 275,
+     "h": 357
+    },
+    {
+     "x": 29,
+     "y": 13,
+     "w": 274,
+     "h": 354
+    },
+    {
+     "x": 29,
+     "y": 14,
+     "w": 275,
+     "h": 353
+    },
+    {
+     "x": 30,
+     "y": 14,
+     "w": 273,
+     "h": 353
+    }
+   ],
+   "export_scale": "original"
+  },
+  {
+   "id": "vfx_horror_overlays",
+   "source_index": 82,
+   "file": "vfx/vfx_horror_overlays.png",
+   "frameWidth": 543,
+   "frameHeight": 362,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "export_scale": "original",
+   "note": "stretch to full screen; dark edges are intentional"
+  },
+  {
+   "id": "tiles_terrain",
+   "source_index": 95,
+   "file": "tiles/tiles_terrain.png",
+   "frameWidth": 256,
+   "frameHeight": 256,
+   "cols": 4,
+   "rows": 4,
+   "edge_mismatch_per_tile": [
+    21.5,
+    14.5,
+    23.1,
+    15.4,
+    29.4,
+    27.8,
+    28.1,
+    30.5,
+    20.4,
+    21.9,
+    19.0,
+    10.2,
+    29.9,
+    32.3,
+    30.0,
+    25.5
+   ],
+   "note": "edge_mismatch = mean colour difference between opposite edges (0 = perfectly seamless, < 12 usually looks seamless)"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "map_A_rural_road",
+   "source_index": 84,
+   "file": "maps/map_A_rural_road.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 959934,
+   "source_bytes": 3763865
+  },
+  {
+   "id": "map_B_courtyard",
+   "source_index": 86,
+   "file": "maps/map_B_courtyard.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 880214,
+   "source_bytes": 3442428
+  },
+  {
+   "id": "map_C_temple_gate",
+   "source_index": 85,
+   "file": "maps/map_C_temple_gate.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 847638,
+   "source_bytes": 3411440
+  },
+  {
+   "id": "map_D_bell_tower",
+   "source_index": 93,
+   "file": "maps/map_D_bell_tower.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 780358,
+   "source_bytes": 3358093
+  },
+  {
+   "id": "map_E_pavilion",
+   "source_index": 87,
+   "file": "maps/map_E_pavilion.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 861086,
+   "source_bytes": 3381238
+  },
+  {
+   "id": "map_F_cemetery",
+   "source_index": 88,
+   "file": "maps/map_F_cemetery.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 971586,
+   "source_bytes": 3909010
+  },
+  {
+   "id": "map_G_forest_path",
+   "source_index": 91,
+   "file": "maps/map_G_forest_path.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 937150,
+   "source_bytes": 3710337
+  },
+  {
+   "id": "ui_journal_book",
+   "source_index": 70,
+   "file": "ui/ui_journal_book.png",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 2410522,
+   "source_bytes": 2743213
+  },
+  {
+   "id": "prop_banyan_canopy",
+   "source_index": 90,
+   "file": "props/prop_banyan_canopy.png",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 1857361,
+   "source_bytes": 2116183
+  },
+  {
+   "id": "cut_dusk_bell",
+   "source_index": 98,
+   "file": "cutscenes/cut_dusk_bell.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 655140,
+   "source_bytes": 2882090
+  },
+  {
+   "id": "cut_farmer_warning",
+   "source_index": 99,
+   "file": "cutscenes/cut_farmer_warning.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 784744,
+   "source_bytes": 3184402
+  },
+  {
+   "id": "cut_last_light_road",
+   "source_index": 100,
+   "file": "cutscenes/cut_last_light_road.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 826292,
+   "source_bytes": 3340537
+  },
+  {
+   "id": "cut_lone_lantern_courtyard",
+   "source_index": 101,
+   "file": "cutscenes/cut_lone_lantern_courtyard.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 715290,
+   "source_bytes": 3073959
+  },
+  {
+   "id": "cut_sealed_gate",
+   "source_index": 102,
+   "file": "cutscenes/cut_sealed_gate.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 683116,
+   "source_bytes": 2971793
+  },
+  {
+   "id": "cut_poem_restored",
+   "source_index": 103,
+   "file": "cutscenes/cut_poem_restored.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 540874,
+   "source_bytes": 2520683
+  },
+  {
+   "id": "cut_owl_bell",
+   "source_index": 104,
+   "file": "cutscenes/cut_owl_bell.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 513094,
+   "source_bytes": 2582167
+  },
+  {
+   "id": "cut_forgotten_poem",
+   "source_index": 105,
+   "file": "cutscenes/cut_forgotten_poem.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 536516,
+   "source_bytes": 2505476
+  },
+  {
+   "id": "cut_memory_keeper",
+   "source_index": 106,
+   "file": "cutscenes/cut_memory_keeper.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 576382,
+   "source_bytes": 2618496
+  },
+  {
+   "id": "cut_shadow_banyan",
+   "source_index": 107,
+   "file": "cutscenes/cut_shadow_banyan.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 639484,
+   "source_bytes": 2939845
+  },
+  {
+   "id": "cut_shadow_corridor",
+   "source_index": 108,
+   "file": "cutscenes/cut_shadow_corridor.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 578260,
+   "source_bytes": 2671525
+  },
+  {
+   "id": "cut_golden_light",
+   "source_index": 109,
+   "file": "cutscenes/cut_golden_light.webp",
+   "size": [
+    1672,
+    941
+   ],
+   "bytes": 670728,
+   "source_bytes": 3016372
+  }
+ ],
+ "skipped": [
+  {
+   "index": 12,
+   "file": "NPC/นกฮูกโรงนาแผ่ปีกสี่มุมมอง-2.png"
+  },
+  {
+   "index": 16,
+   "file": "NPC/ผู้ดูแลสุสานเฒ่าในสี่มุมมอง.png"
+  },
+  {
+   "index": 18,
+   "file": "NPC/รำพึง ชาวบ้านไทยสี่มุมมอง.png"
+  },
+  {
+   "index": 20,
+   "file": "NPC/สไปรต์ชีตนกฮูกบิน 4 ทิศ 24 เฟรม-1.png"
+  },
+  {
+   "index": 28,
+   "file": "NPC/สไปรต์เงามรณะสี่ทิศ.png"
+  },
+  {
+   "index": 33,
+   "file": "NPC/เงามรณะเอื้อมมือสี่ทิศ-1.png"
+  },
+  {
+   "index": 35,
+   "file": "NPC/แผ่นสไปรต์ชาวนาไทยสี่มุมมอง.png"
+  },
+  {
+   "index": 36,
+   "file": "NPC/แผ่นอ้างอิงควายไทยสี่มุมมอง-1.png"
+  },
+  {
+   "index": 37,
+   "file": "NPC/แผ่นอ้างอิงนกแสก 8 มุมมอง-1.png"
+  },
+  {
+   "index": 40,
+   "file": "NPC/แอตลาสสไปรต์ควายไทยสี่ทิศ-2.png"
+  },
+  {
+   "index": 46,
+   "file": "ตัวละครภาคิน/Four-direction lantern walker sprite sheet.png"
+  },
+  {
+   "index": 49,
+   "file": "ตัวละครภาคิน/Phakin's Four-Direction Pixel Sprite Sheet-2.png"
+  },
+  {
+   "index": 56,
+   "file": "ตัวละครภาคิน/Phakin’s Four-View Lantern Sprite Sheet-1.png"
+  },
+  {
+   "index": 59,
+   "file": "ตัวละครภาคิน/ชีตสไปรต์ 4x4 หันมองข้ามไหล่-2.png"
+  },
+  {
+   "index": 62,
+   "file": "ตัวละครภาคิน/พาคินซ่อนตัวพร้อมโคมไฟ-1.png"
+  },
+  {
+   "index": 92,
+   "file": "แผนที่/แผงแอสเซ็ตสถาปัตยกรรมวัดไทยพิกเซล‑อาร์ต-2.png"
+  }
+ ]
+}

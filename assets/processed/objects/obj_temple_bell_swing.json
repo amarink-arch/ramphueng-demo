@@ -1,0 +1,13 @@
+{
+ "id": "obj_temple_bell_swing",
+ "source_index": 8,
+ "source_file": "Interactive Objects/TEMPLE_BELL_Swing_8F.png",
+ "file": "objects/obj_temple_bell_swing.png",
+ "frameWidth": 395,
+ "frameHeight": 380,
+ "cols": 4,
+ "rows": 2,
+ "frames": 8,
+ "export_scale": "original",
+ "note": "frames cropped with one shared window so the animation motion is preserved"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "tiles_terrain",
+ "source_index": 95,
+ "file": "tiles/tiles_terrain.png",
+ "frameWidth": 256,
+ "frameHeight": 256,
+ "cols": 4,
+ "rows": 4,
+ "edge_mismatch_per_tile": [
+  21.5,
+  14.5,
+  23.1,
+  15.4,
+  29.4,
+  27.8,
+  28.1,
+  30.5,
+  20.4,
+  21.9,
+  19.0,
+  10.2,
+  29.9,
+  32.3,
+  30.0,
+  25.5
+ ],
+ "note": "edge_mismatch = mean colour difference between opposite edges (0 = perfectly seamless, < 12 usually looks seamless)"
+}
